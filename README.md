@@ -184,18 +184,6 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 💻 Author
-
-**Harshavardhan Reddy**
-
-GitHub:
-https://github.com/harshavardhanreddy020304
-
-LinkedIn:
-https://linkedin.com/in/harshavardhan-reddy-marri-1b137b28b
-
----
-
 ## ⭐ If you like this project
 
 Give this repository a ⭐ on GitHub.
